@@ -4,28 +4,28 @@
 extern Gfx D_09001000_3A6BE0[];
 extern Gfx D_09001418_3A6FF8[];
 
-void merlin_house_stars_init(EffectInstance* effect);
-void merlin_house_stars_update(EffectInstance* effect);
-void merlin_house_stars_render(EffectInstance* effect);
-void merlin_house_stars_appendGfx(void* effect);
+void merlon_house_stars_init(EffectInstance* effect);
+void merlon_house_stars_update(EffectInstance* effect);
+void merlon_house_stars_render(EffectInstance* effect);
+void merlon_house_stars_appendGfx(void* effect);
 
-EffectInstance* merlin_house_stars_main(s32 arg0, f32 arg1, f32 arg2, f32 arg3) {
+EffectInstance* merlon_house_stars_main(s32 arg0, f32 arg1, f32 arg2, f32 arg3) {
     EffectBlueprint bp;
     EffectInstance* effect;
-    MerlinHouseStarsFXData* data;
+    MerlonHouseStarsFXData* data;
     s32 numParts = 1;
 
-    bp.init = merlin_house_stars_init;
-    bp.update = merlin_house_stars_update;
-    bp.renderScene = merlin_house_stars_render;
+    bp.init = merlon_house_stars_init;
+    bp.update = merlon_house_stars_update;
+    bp.renderScene = merlon_house_stars_render;
     bp.unk_00 = 0;
     bp.renderUI = nullptr;
-    bp.effectID = EFFECT_MERLIN_HOUSE_STARS;
+    bp.effectID = EFFECT_MERLON_HOUSE_STARS;
 
     effect = create_effect_instance(&bp);
     effect->numParts = numParts;
-    data = effect->data.merlinHouseStars = general_heap_malloc(numParts * sizeof(*data));
-    ASSERT(effect->data.merlinHouseStars != nullptr);
+    data = effect->data.merlonHouseStars = general_heap_malloc(numParts * sizeof(*data));
+    ASSERT(effect->data.merlonHouseStars != nullptr);
 
     data->unk_04 = 100;
     data->unk_00 = arg0;
@@ -44,11 +44,11 @@ EffectInstance* merlin_house_stars_main(s32 arg0, f32 arg1, f32 arg2, f32 arg3) 
     return effect;
 }
 
-void merlin_house_stars_init(EffectInstance* effect) {
+void merlon_house_stars_init(EffectInstance* effect) {
 }
 
-void merlin_house_stars_update(EffectInstance* effect) {
-    MerlinHouseStarsFXData* data = effect->data.merlinHouseStars;
+void merlon_house_stars_update(EffectInstance* effect) {
+    MerlonHouseStarsFXData* data = effect->data.merlonHouseStars;
     s32 unk_04;
 
     if (effect->flags & FX_INSTANCE_FLAG_DISMISS) {
@@ -110,11 +110,11 @@ void merlin_house_stars_update(EffectInstance* effect) {
     }
 }
 
-void merlin_house_stars_render(EffectInstance* effect) {
+void merlon_house_stars_render(EffectInstance* effect) {
     RenderTask renderTask;
     RenderTask* retTask;
 
-    renderTask.appendGfx = merlin_house_stars_appendGfx;
+    renderTask.appendGfx = merlon_house_stars_appendGfx;
     renderTask.appendGfxArg = effect;
     renderTask.dist = 0;
     renderTask.renderMode = RENDER_MODE_CLOUD_NO_ZCMP;
@@ -126,11 +126,11 @@ void merlin_house_stars_render(EffectInstance* effect) {
 void func_E00A639C(void) {
 }
 
-#define PM_CC1_MERLIN_STARS     0, 0, 0, 1, TEXEL1, 0, PRIMITIVE, TEXEL0
-#define PM_CC2_MERLIN_STARS     0, 0, 0, COMBINED, COMBINED, 0, ENVIRONMENT, 0
+#define PM_CC1_MERLON_STARS     0, 0, 0, 1, TEXEL1, 0, PRIMITIVE, TEXEL0
+#define PM_CC2_MERLON_STARS     0, 0, 0, COMBINED, COMBINED, 0, ENVIRONMENT, 0
 
-void merlin_house_stars_appendGfx(void* effect) {
-    MerlinHouseStarsFXData* data = ((EffectInstance*)effect)->data.merlinHouseStars;
+void merlon_house_stars_appendGfx(void* effect) {
+    MerlonHouseStarsFXData* data = ((EffectInstance*)effect)->data.merlonHouseStars;
     s32 envAlpha = data->alpha;
     Matrix4f sp10;
     Matrix4f sp50;
@@ -148,7 +148,7 @@ void merlin_house_stars_appendGfx(void* effect) {
     gSPMatrix(gMainGfxPos++, &gDisplayContext->matrixStack[gMatrixListPos++], G_MTX_PUSH | G_MTX_LOAD | G_MTX_MODELVIEW);
     gDPSetPrimColor(gMainGfxPos++, 0, 0, 0, 0, 0, 127);
     gDPSetEnvColor(gMainGfxPos++, 0, 0, 0, envAlpha);
-    gDPSetCombineMode(gMainGfxPos++, PM_CC1_MERLIN_STARS, PM_CC2_MERLIN_STARS);
+    gDPSetCombineMode(gMainGfxPos++, PM_CC1_MERLON_STARS, PM_CC2_MERLON_STARS);
     gSPDisplayList(gMainGfxPos++, D_09001000_3A6BE0);
 
     uls = data->unk_1C * 4.0f;

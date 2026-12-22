@@ -12,10 +12,6 @@ INCLUDE_IMG("effects/gfx/D_09000200_3932A0.png", D_09000200_3932A0);
 #include "effects/gfx/D_09000950_3939F0.gfx.inc.c"
 
 #include "effects/gfx/D_090009F8_393A98.vtx.inc.c"
-#include "effects/gfx/D_09000B18_393BB8.vtx.inc.c"
-#include "effects/gfx/D_09000BB8_393C58.vtx.inc.c"
 #include "effects/gfx/D_09000CF8_393D98.vtx.inc.c"
-#include "effects/gfx/D_09000E18_393EB8.vtx.inc.c"
-#include "effects/gfx/D_09000EB8_393F58.vtx.inc.c"
 
 #include "effects/gfx/D_09000FF8_394098.gfx.inc.c"

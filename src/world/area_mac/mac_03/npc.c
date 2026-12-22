@@ -160,7 +160,7 @@ EvtScript N(EVS_NpcInteract_Toad_01) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Station_0067)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Station_0068)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Station_0069)
@@ -214,7 +214,7 @@ EvtScript N(EVS_NpcInteract_Toadette_01) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Station_006A)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Station_006B)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Station_006C)
@@ -268,7 +268,7 @@ EvtScript N(EVS_NpcInteract_Toad_02) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Station_006D)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Station_006E)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Station_006F)
@@ -331,7 +331,7 @@ EvtScript N(EVS_NpcInteract_ToadKid_02) = {
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Station_0070)
             Set(LVar1, MSG_MAC_Station_0071)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Station_0072)
             Set(LVar1, MSG_MAC_Station_0073)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)

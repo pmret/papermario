@@ -1384,7 +1384,7 @@ EvtScript N(EVS_NpcInteract_Fuzzipede1) = {
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00D9)
             Set(LVar1, MSG_MAC_Port_00DC)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00DA)
             Set(LVar1, MSG_MAC_Port_00DD)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
@@ -1500,7 +1500,7 @@ EvtScript N(EVS_NpcInteract_Toad_04) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00CC)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00CD)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Port_00CE)
@@ -1552,7 +1552,7 @@ EvtScript N(EVS_NpcInteract_Toad_05) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00CF)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00D0)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Port_00D1)
@@ -1604,7 +1604,7 @@ EvtScript N(EVS_NpcInteract_Toad_06) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00D3)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00D4)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Port_00D5)
@@ -1656,7 +1656,7 @@ EvtScript N(EVS_NpcInteract_Toad_07) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00D6)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00D7)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Port_00D8)
@@ -1708,7 +1708,7 @@ EvtScript N(EVS_NpcInteract_Bartender) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00C6)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00C7)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Port_00C8)
@@ -1760,7 +1760,7 @@ EvtScript N(EVS_NpcInteract_Toad_02) = {
 #if VERSION_JP
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_MAC_Port_00C9)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Port_00CA)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_MAC_Port_00CB)

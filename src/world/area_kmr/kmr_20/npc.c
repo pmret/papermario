@@ -470,7 +470,7 @@ EvtScript N(EVS_NpcInteract_Luigi) = {
         Call(SpeakToPlayer, NPC_SELF, ANIM_Luigi_Talk, ANIM_Luigi_Idle, 0, MSG_CH0_00E5)
     Else
         Switch(GB_StoryProgress)
-            CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+            CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
                 Call(SpeakToPlayer, NPC_SELF, ANIM_Luigi_Talk, ANIM_Luigi_Idle, 0, MSG_CH0_00E6)
             CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
                 Call(SpeakToPlayer, NPC_SELF, ANIM_Luigi_Talk, ANIM_Luigi_Idle, 0, MSG_CH0_00E7)
@@ -516,7 +516,7 @@ EvtScript N(EVS_NpcInit_Luigi_0) = {
     EndIf
     Call(BindNpcInteract, NPC_SELF, Ref(N(EVS_NpcInteract_Luigi)))
     Switch(GB_StoryProgress)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Call(SetNpcPos, NPC_SELF, NPC_DISPOSE_LOCATION)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Call(SetNpcPos, NPC_SELF, -145, 30, -50)
@@ -566,7 +566,7 @@ EvtScript N(EVS_NpcInit_Luigi_1) = {
         Return
     EndIf
     Switch(GB_StoryProgress)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Call(SetNpcPos, NPC_SELF, 500, 0, -200)
             Call(InterpNpcYaw, NPC_SELF, 90, 0)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)

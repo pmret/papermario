@@ -3,13 +3,7 @@
 #include "include_asset.h"
 
 #include "effects/gfx/D_09000000_3E5F30.vtx.inc.c"
-#include "effects/gfx/D_090001A0_3E60D0.vtx.inc.c"
-#include "effects/gfx/D_090001C0_3E60F0.vtx.inc.c"
-#include "effects/gfx/D_090001E0_3E6110.vtx.inc.c"
 #include "effects/gfx/D_09000220_3E6150.vtx.inc.c"
-#include "effects/gfx/D_09000230_3E6160.vtx.inc.c"
-#include "effects/gfx/D_09000240_3E6170.vtx.inc.c"
-#include "effects/gfx/D_09000250_3E6180.vtx.inc.c"
 #include "effects/gfx/D_09000280_3E61B0.gfx.inc.c"
 #include "effects/gfx/D_090002B8_3E61E8.gfx.inc.c"
 #include "effects/gfx/D_090002E8_3E6218.gfx.inc.c"
@@ -62,7 +56,6 @@ u8 D_09004E08_3EAD38[0x1E0] = {};
 
 #include "effects/gfx/D_09004FE8_3EAF18.gfx.inc.c"
 #include "effects/gfx/D_09005090_3EAFC0.gfx.inc.c"
-#include "effects/gfx/D_090050F0_3EB020.gfx.inc.c"
 #include "effects/gfx/D_09005168_3EB098.gfx.inc.c"
 #include "effects/gfx/D_090051E0_3EB110.gfx.inc.c"
 #include "effects/gfx/D_09005258_3EB188.gfx.inc.c"

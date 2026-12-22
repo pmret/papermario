@@ -5,7 +5,7 @@ EvtScript N(EVS_NpcInteract_GossipTrio) = {
             Set(LVar0, MSG_MAC_Housing_00EF)
             Set(LVar1, MSG_MAC_Housing_00F0)
             Set(LVar2, MSG_MAC_Housing_00F1)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Housing_00F2)
             Set(LVar1, MSG_MAC_Housing_00F3)
             Set(LVar2, MSG_MAC_Housing_00F4)

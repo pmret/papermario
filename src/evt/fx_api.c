@@ -612,8 +612,8 @@ API_CALLABLE(PlayEffect_impl) {
         case EFFECT_ENERGY_ORB_WAVE:
             effectRet = fx_energy_orb_wave(iVar1, fVar2, fVar3, fVar4, fVar5, iVar6);
             break;
-        case EFFECT_MERLIN_HOUSE_STARS:
-            effectRet = fx_merlin_house_stars(iVar1, fVar2, fVar3, fVar4);
+        case EFFECT_MERLON_HOUSE_STARS:
+            effectRet = fx_merlon_house_stars(iVar1, fVar2, fVar3, fVar4);
             break;
         case EFFECT_MOTION_BLUR_FLAME:
             effectRet = fx_motion_blur_flame(iVar1, fVar2, fVar3, fVar4, fVar5, iVar6);
