@@ -4345,24 +4345,24 @@ segments:
       - [0x3D2ED0, gfx, D_090011D0_3A54F0]
       - [0x3D2EF0, gfx, D_090011F0_3A5510]
       - [0x3D2F10, gfx, D_09001210_3A5530]
-  - name: effect_merlin_house_stars
+  - name: effect_merlon_house_stars
     dir: effects
     type: code
     start: 0x3D2F30
     vram: 0xE00A6000
     subsegments:
-    - [0x3D2F30, c, merlin_house_stars]
+    - [0x3D2F30, c, merlon_house_stars]
     - [0x3D35C0]
-  - name: effect_gfx_merlin_house_stars
+  - name: effect_gfx_merlon_house_stars
     dir: effects/gfx
     type: code
     start: 0x3D35C0
     vram: 0x09000000
     subsegments:
-    - [0x3D35C0, c, merlin_house_stars]
+    - [0x3D35C0, c, merlon_house_stars]
     - start: 0x3D35C0
       type: .data
-      name: merlin_house_stars
+      name: merlon_house_stars
       subsegments:
       - [0x3D35C0, i4, D_09000000_3A5BE0, 64, 64]
       - [0x3D3DC0, i4, D_09000800_3A63E0, 64, 64]

@@ -139,7 +139,7 @@ EvtScript N(EVS_Main) = {
             Call(MakeNpcs, false, Ref(N(IntroNPCs)))
         CaseGe(STORY_EPILOGUE)
             Call(MakeNpcs, false, Ref(N(EpilogueNPCs)))
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Call(MakeNpcs, false, Ref(N(Chapter0NPCs)))
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Call(MakeNpcs, false, Ref(N(Chapter1NPCs)))
@@ -152,7 +152,7 @@ EvtScript N(EVS_Main) = {
         CaseDefault
             Call(MakeNpcs, false, Ref(N(DefaultNPCs)))
     EndSwitch
-    IfGe(GB_StoryProgress, STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+    IfGe(GB_StoryProgress, STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
         Call(ModifyColliderFlags, MODIFY_COLLIDER_FLAGS_SET_BITS, COLLIDER_tt, COLLIDER_FLAGS_UPPER_MASK)
     EndIf
     Exec(N(EVS_SetupFlowerModels))

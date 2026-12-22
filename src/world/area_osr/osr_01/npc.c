@@ -35,7 +35,7 @@ EvtScript N(EVS_NpcInteract_Toad) = {
     Switch(GB_StoryProgress)
         CaseLt(STORY_CH0_MET_STAR_SPIRITS)
             Set(LVar0, MSG_OSR_0000)
-        CaseLt(STORY_CH1_SPOKE_WITH_MERLIN)
+        CaseLt(STORY_CH1_SPOKE_WITH_MERLON)
             Set(LVar0, MSG_OSR_0001)
         CaseLt(STORY_CH1_STAR_SPRIT_DEPARTED)
             Set(LVar0, MSG_OSR_0002)

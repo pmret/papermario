@@ -5,7 +5,7 @@ EvtScript N(EVS_NpcInteract_ToadKids) = {
             Set(LVar0, MSG_MAC_Housing_00E0)
             Set(LVar1, MSG_MAC_Housing_00E1)
             Set(LVar2, MSG_MAC_Housing_00E2)
-        CaseLt(STORY_CH1_MERLIN_REVEALED_KOOPA_BROS)
+        CaseLt(STORY_CH1_MERLON_REVEALED_KOOPA_BROS)
             Set(LVar0, MSG_MAC_Housing_00E3)
             Set(LVar1, MSG_MAC_Housing_00E4)
             Set(LVar2, MSG_MAC_Housing_00E5)
