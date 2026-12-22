@@ -15,7 +15,6 @@ INCLUDE_IMG("effects/gfx/D_09001200_351420.png", D_09001200_351420);
 INCLUDE_IMG("effects/gfx/D_09001400_351620.png", D_09001400_351620);
 INCLUDE_IMG("effects/gfx/D_09001600_351820.png", D_09001600_351820);
 INCLUDE_IMG("effects/gfx/D_09001800_351A20.png", D_09001800_351A20);
-INCLUDE_IMG("effects/gfx/D_09001A00_351C20.png", D_09001A00_351C20);
 
 #include "effects/gfx/D_09001C00_351E20.vtx.inc.c"
 #include "effects/gfx/D_09001C10_351E30.vtx.inc.c"
